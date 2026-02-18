@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<!-- Filter Buttons -->
+<div class="buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+    <img src="https://picsum.photos/id/1018/400/300" class="image nature" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1015/400/300" class="image nature" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1019/400/300" class="image city" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1020/400/300" class="image city" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1024/400/300" class="image nature" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1035/400/300" class="image city" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1043/400/300" class="image nature" onclick="openLightbox(this)">
+    <img src="https://picsum.photos/id/1050/400/300" class="image city" onclick="openLightbox(this)">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+    <img id="lightbox-img">
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

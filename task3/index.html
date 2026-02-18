@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-working-on-her-laptop-5074-large.mp4" type="video/mp4">
+</video>
+
+
+    <!-- Navigation -->
+    <nav>
+        <h2 class="logo">MyPortfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <h1>Hello, I'm Nitla Bhavani</h1>
+        <p>Frontend Developer | Student | Tech Enthusiast</p>
+        <button onclick="scrollToSection('projects')">View My Work</button>
+    </section>
+
+   <section id="about" class="section light">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate and dedicated Computer Science student with a strong interest in web development.
+        I have hands-on experience in HTML, CSS, JavaScript, and full stack development.
+    </p>
+    <p>
+        I enjoy building responsive and user-friendly websites that provide real-world solutions.
+        I continuously work on improving my coding skills and learning new technologies.
+    </p>
+    <p>
+        My goal is to become a skilled software developer and contribute to innovative projects
+        that create meaningful impact.
+    </p>
+</section>
+
+
+   <section id="projects" class="section">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+        <h3>Mini Project – Database Schema Portal</h3>
+        <p>
+            A web-based portal for accessing Government and Central schemes.
+            Designed database schema for structured data storage and retrieval.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>FSD Project – Service Marketplace</h3>
+        <p>
+            A full stack service marketplace platform where users can book
+            and provide various services with authentication and dynamic data handling.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>GameZone</h3>
+        <p>
+            An interactive gaming website with multiple browser-based games,
+            responsive UI, and engaging user experience.
+        </p>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section light">
+        <h2>Contact Me</h2>
+        <p>Email: nitla@gmail.com</p>
+        <p>LinkedIn: linkedin.com/in/nitlabhavani</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
